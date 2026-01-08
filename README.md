@@ -15,7 +15,7 @@ Discovering of cloning method.We create here meal in a menu we want with other m
 ## Installation
 
 # Cloner le projet
-git clone https://github.com/votre-nom/projet.git
+git clone https://github.com/Maelguedou/clone
 
 # Installer les dépendances PHP et JS
 composer install
